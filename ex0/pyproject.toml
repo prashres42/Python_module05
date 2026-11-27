@@ -1,0 +1,15 @@
+[tool.poetry]
+name = "ex0-loading"
+version = "0.1.0"
+description = "Exercise 0: stock the sealed laboratory with reagents"
+authors = ["Alchemist <alchemist@example.com>"]
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.10"
+pandas = ">=2.0"
+numpy = ">=1.24"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
