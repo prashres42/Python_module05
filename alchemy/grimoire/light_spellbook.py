@@ -8,7 +8,7 @@ def light_spell_allowed_ingredients() -> list[str]:
 
 def light_spell_record(spell_name: str, ingredients: str) -> str:
     """Record a light spell after asking the validator for a verdict."""
-    from .light__validator import validate_ingredients
+    from .light_validator import validate_ingredients
 
     validation = validate_ingredients(ingredients)
     if validation.endswith(" - VALID"):

@@ -1,11 +1,11 @@
-"""The dark validator: the other naive half of the circular import."""
+"""The light validator: it knows the spellbook's ingredient list."""
 
-from .dark__spellbook import dark_spell_allowed_ingredients
+from .light_spellbook import light_spell_allowed_ingredients
 
 
-def dark_validate_ingredients(ingredients: str) -> str:
+def validate_ingredients(ingredients: str) -> str:
     """Return the ingredients together with a VALID or INVALID verdict."""
-    allowed = dark_spell_allowed_ingredients()
+    allowed = light_spell_allowed_ingredients()
     lowered = ingredients.lower()
     is_valid = any(item in lowered for item in allowed)
     verdict = "VALID" if is_valid else "INVALID"

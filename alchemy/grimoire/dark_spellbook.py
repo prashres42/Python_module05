@@ -1,6 +1,6 @@
 """The dark spellbook: the naive half of a circular import."""
 
-from .dark__validator import dark_validate_ingredients
+from .dark_validator import dark_validate_ingredients
 
 
 def dark_spell_allowed_ingredients() -> list[str]:

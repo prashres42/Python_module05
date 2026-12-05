@@ -7,7 +7,7 @@ if __name__ == "__main__":
     except ImportError:
         print("Error: Install requirements, run:")
         print("pip install -r requirements.txt")
-        sys.exit()
+        sys.exit(1)
     load_dotenv()
 
     configuration_variables = [
@@ -25,11 +25,11 @@ if __name__ == "__main__":
     matrix_allow = "development", "production"
     if dict_conf_var["MATRIX_MODE"] not in matrix_allow:
         print("Invalid configuration on MATRIX_MODE or no .env file")
-        sys.exit()
+        sys.exit(1)
 
     if miss_conf:
         print(f"[ERROR] missing this configuration {miss_conf}")
-        sys.exit()
+        sys.exit(1)
 
     print("ORACLE STATUS: Reading the Matrix...\n")
     if dict_conf_var["MATRIX_MODE"] == "development":
