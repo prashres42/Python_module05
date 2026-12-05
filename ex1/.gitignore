@@ -1,7 +1,2 @@
-# Secrets must never reach version control.
 .env
-.env.local
-
-# Python noise.
-__pycache__/
-*.py[cod]
+/.env

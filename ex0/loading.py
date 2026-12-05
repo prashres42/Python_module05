@@ -1,5 +1,3 @@
-"""Stock the laboratory: show reagent versions and compare pip with Poetry."""
-
 import importlib
 
 PIP_COMMAND = "pip install -r ex0/requirements.txt"
@@ -11,7 +9,7 @@ REAGENTS: dict[str, str] = {
 
 
 def reagent_version(name: str) -> str | None:
-    try: 
+    try:
         module = importlib.import_module(name)
     except ImportError:
         return None
@@ -35,7 +33,6 @@ def describe_reagents() -> list[str]:
 
 
 def print_install_help(missing: list[str]) -> None:
-    """Explain how to install the missing reagents with both tools."""
     print(f"Missing reagents: {', '.join(missing)}")
     print()
     print("Install them with pip:")

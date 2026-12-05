@@ -1,15 +1,22 @@
-[tool.poetry]
-name = "ex0-loading"
+[project]
+name = "ex0"
 version = "0.1.0"
-description = "Exercise 0: stock the sealed laboratory with reagents"
-authors = ["Alchemist <alchemist@example.com>"]
-package-mode = false
+description = ""
+authors = [
+    {name = "prashres"}
+]
 
-[tool.poetry.dependencies]
-python = "^3.10"
-pandas = ">=2.0"
-numpy = ">=1.24"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy (>=1.24)",
+    "pandas (>=2.0)"
+]
+
 
 [build-system]
-requires = ["poetry-core"]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
 build-backend = "poetry.core.masonry.api"
+
+[tool.poetry]
+package-mode = false
+
